@@ -11,13 +11,18 @@ public class Employee {
 	
 
 	public Employee(Long id, String name, String email, String department, double salary, String role) {
-		super();
 		this.id = id;
 		this.name = name;
 		this.email = email;
 		this.department = department;
 		this.salary = salary;
 		this.role = role;
+	}
+	public Employee(Long id, String name, String email){
+		this();
+		this.id=id;
+		this.name=name;
+		this.email=email;
 	}
 
 
